@@ -137,11 +137,11 @@ Prototipo funcional desarrollado en un sprint de 8 horas bajo metodología ágil
 
 ### ⚡ Actividad reciente
 <!--START_SECTION:activity-->
-1. 🎉 Merged PR [#1](https://github.com/MarioPerezHamm/Command-and-Control-C2-/pull/1) in [MarioPerezHamm/Command-and-Control-C2-](https://github.com/MarioPerezHamm/Command-and-Control-C2-)
-2. ℹ️ Labeled PR [#1](https://github.com/MarioPerezHamm/Command-and-Control-C2-/pull/1) in [MarioPerezHamm/Command-and-Control-C2-](https://github.com/MarioPerezHamm/Command-and-Control-C2-)
-3. 💪 Opened PR [#1](https://github.com/MarioPerezHamm/Command-and-Control-C2-/pull/1) in [MarioPerezHamm/Command-and-Control-C2-](https://github.com/MarioPerezHamm/Command-and-Control-C2-)
-4. ℹ️ Labeled PR [#6](https://github.com/MarioPerezHamm/reforestacion-app/pull/6) in [MarioPerezHamm/reforestacion-app](https://github.com/MarioPerezHamm/reforestacion-app)
-5. 💪 Opened PR [#6](https://github.com/MarioPerezHamm/reforestacion-app/pull/6) in [MarioPerezHamm/reforestacion-app](https://github.com/MarioPerezHamm/reforestacion-app)
+1. ℹ️ Assigned issue [#19](https://github.com/No-Country-simulation/s-1226-equipo-26/issues/19) in [No-Country-simulation/s-1226-equipo-26](https://github.com/No-Country-simulation/s-1226-equipo-26)
+2. ℹ️ Assigned issue [#18](https://github.com/No-Country-simulation/s-1226-equipo-26/issues/18) in [No-Country-simulation/s-1226-equipo-26](https://github.com/No-Country-simulation/s-1226-equipo-26)
+3. ℹ️ Assigned issue [#16](https://github.com/No-Country-simulation/s-1226-equipo-26/issues/16) in [No-Country-simulation/s-1226-equipo-26](https://github.com/No-Country-simulation/s-1226-equipo-26)
+4. ℹ️ Assigned issue [#17](https://github.com/No-Country-simulation/s-1226-equipo-26/issues/17) in [No-Country-simulation/s-1226-equipo-26](https://github.com/No-Country-simulation/s-1226-equipo-26)
+5. 💪 Opened PR [#38](https://github.com/No-Country-simulation/s-1226-equipo-26/pull/38) in [No-Country-simulation/s-1226-equipo-26](https://github.com/No-Country-simulation/s-1226-equipo-26)
 <!--END_SECTION:activity-->
 
 ---
