@@ -137,11 +137,11 @@ Prototipo funcional desarrollado en un sprint de 8 horas bajo metodología ágil
 
 ### ⚡ Actividad reciente
 <!--START_SECTION:activity-->
-1. 💪 Opened PR [#68](https://github.com/No-Country-simulation/s-1226-equipo-26/pull/68) in [No-Country-simulation/s-1226-equipo-26](https://github.com/No-Country-simulation/s-1226-equipo-26)
-2. ℹ️ Assigned issue [#48](https://github.com/No-Country-simulation/s-1226-equipo-26/issues/48) in [No-Country-simulation/s-1226-equipo-26](https://github.com/No-Country-simulation/s-1226-equipo-26)
-3. ℹ️ Assigned issue [#61](https://github.com/No-Country-simulation/s-1226-equipo-26/issues/61) in [No-Country-simulation/s-1226-equipo-26](https://github.com/No-Country-simulation/s-1226-equipo-26)
-4. 🔒 Closed issue [#15](https://github.com/No-Country-simulation/s-1226-equipo-26/issues/15) in [No-Country-simulation/s-1226-equipo-26](https://github.com/No-Country-simulation/s-1226-equipo-26)
-5. 🎉 Merged PR [#40](https://github.com/No-Country-simulation/s-1226-equipo-26/pull/40) in [No-Country-simulation/s-1226-equipo-26](https://github.com/No-Country-simulation/s-1226-equipo-26)
+1. ℹ️ Unlabeled PR [#68](https://github.com/No-Country-simulation/s-1226-equipo-26/pull/68) in [No-Country-simulation/s-1226-equipo-26](https://github.com/No-Country-simulation/s-1226-equipo-26)
+2. ℹ️ Unlabeled PR [#68](https://github.com/No-Country-simulation/s-1226-equipo-26/pull/68) in [No-Country-simulation/s-1226-equipo-26](https://github.com/No-Country-simulation/s-1226-equipo-26)
+3. ℹ️ Labeled PR [#68](https://github.com/No-Country-simulation/s-1226-equipo-26/pull/68) in [No-Country-simulation/s-1226-equipo-26](https://github.com/No-Country-simulation/s-1226-equipo-26)
+4. ℹ️ Labeled PR [#68](https://github.com/No-Country-simulation/s-1226-equipo-26/pull/68) in [No-Country-simulation/s-1226-equipo-26](https://github.com/No-Country-simulation/s-1226-equipo-26)
+5. 💪 Opened PR [#68](https://github.com/No-Country-simulation/s-1226-equipo-26/pull/68) in [No-Country-simulation/s-1226-equipo-26](https://github.com/No-Country-simulation/s-1226-equipo-26)
 <!--END_SECTION:activity-->
 
 ---
